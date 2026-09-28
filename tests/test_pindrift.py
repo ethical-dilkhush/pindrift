@@ -7,8 +7,7 @@ from tempfile import TemporaryDirectory
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(PROJECT_DIR))
 
-from pindrift.core import (
-    DEFAULT_FILES,
+from pindrift.core import (  # noqa: E402
     parse_files,
     summarize_counters,
     summarize_packages,

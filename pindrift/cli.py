@@ -4,7 +4,7 @@ import argparse
 import json
 import sys
 from pathlib import Path
-from typing import List, Optional, Sequence, Tuple
+from typing import Optional, Sequence
 
 from pindrift.core import DEFAULT_FILES, PackageSummary, parse_files, summarize_counters, summarize_packages
 
@@ -38,7 +38,7 @@ def main(argv: Optional[Sequence[str]] = None) -> int:
     parser = build_parser()
     args = parser.parse_args(argv)
 
-    roots: List[Path] = []
+    roots: list[Path] = []
     for path in args.paths:
         candidate = Path(path).resolve()
         if not candidate.exists():

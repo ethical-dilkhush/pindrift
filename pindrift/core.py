@@ -1,7 +1,5 @@
 from __future__ import annotations
 
-from typing import List, Tuple
-
 from pindrift._parser import DEFAULT_FILES
 from pindrift._parser import PackageSummary as PackageSummary
 from pindrift._parser import Pin as Pin
